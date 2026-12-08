@@ -30,6 +30,10 @@
   footer{text-align:center; padding:26px 20px 40px; color:var(--muted); font-size:14px; border-top:1px solid var(--line);}
   footer .coinage{font-style:italic; color:var(--accent); margin-bottom:6px;}
   a.mail{color:var(--accent);}
+  a.game{color:var(--ink); text-decoration:none;}
+  a.game:hover{color:var(--accent);}
+  a.status{text-decoration:none;}
+  a.status:hover{background:var(--accent); color:var(--card);}
   @media (max-width:560px){ header h1{font-size:30px;} }
 </style>
 </head>
@@ -39,6 +43,7 @@
   <div class="coinage">Mark the dark, sight the light.</div>
   <nav>
     <a href="#books">Books</a>
+    <a href="#games">Games</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -73,6 +78,25 @@
       <div class="kind">The standalone book</div>
       <p>The book the phrase was coined for &mdash; planned as the first Ramsey Cornelius release. Every book after it carries the phrase.</p>
       <span class="status">Forthcoming</span>
+    </div>
+  </section>
+
+  <section id="games">
+    <h2>Games</h2>
+
+    <div class="book">
+      <h3>SixGuess</h3>
+      <div class="kind">A daily word game</div>
+      <p>One five-letter word a day, six guesses, and a shared leaderboard for friends and family.</p>
+      <span class="status">Coming soon</span>
+    </div>
+
+    <div class="book">
+      <h3><a class="game" href="/aceydeucey">Acey Deucey</a></h3>
+      <div class="kind">The Navy&rsquo;s backgammon</div>
+      <p>Play the old shipboard variant against the computer or a friend online.</p>
+      <a class="status" href="/aceydeucey?install=1">Get the app</a>
+      <a class="status" href="/aceydeucey">Play in the browser</a>
     </div>
   </section>
 

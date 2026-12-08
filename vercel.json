@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/aceydeucey", "destination": "https://acey-deucey-lake.vercel.app/aceydeucey" },
+    { "source": "/aceydeucey/:path*", "destination": "https://acey-deucey-lake.vercel.app/aceydeucey/:path*" },
+    { "source": "/api/acey/:path*", "destination": "https://acey-deucey-lake.vercel.app/api/acey/:path*" },
+    { "source": "/sixguess", "destination": "https://sixguess-rust.vercel.app/sixguess" },
+    { "source": "/sixguess/:path*", "destination": "https://sixguess-rust.vercel.app/sixguess/:path*" }
+  ]
+}
