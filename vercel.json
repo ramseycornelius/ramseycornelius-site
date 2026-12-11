@@ -31,6 +31,18 @@
     {
       "source": "/api/dominoes",
       "destination": "https://dominoes-vert.vercel.app/api/dominoes"
+    },
+    {
+      "source": "/spades",
+      "destination": "https://spades-dun.vercel.app/spades"
+    },
+    {
+      "source": "/spades/:path*",
+      "destination": "https://spades-dun.vercel.app/spades/:path*"
+    },
+    {
+      "source": "/api/spades",
+      "destination": "https://spades-dun.vercel.app/api/spades"
     }
   ]
 }
