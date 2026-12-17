@@ -44,5 +44,47 @@
       "source": "/api/spades",
       "destination": "https://spades-dun.vercel.app/api/spades"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/sixguess",
+      "destination": "https://www.sixguess.com/",
+      "permanent": false
+    },
+    {
+      "source": "/sixguess/:path((?!api/).*)",
+      "destination": "https://www.sixguess.com/:path",
+      "permanent": false
+    },
+    {
+      "source": "/aceydeucey",
+      "destination": "https://www.sixguess.com/aceydeucey",
+      "permanent": false
+    },
+    {
+      "source": "/aceydeucey/:path*",
+      "destination": "https://www.sixguess.com/aceydeucey/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/dominoes",
+      "destination": "https://www.sixguess.com/dominoes",
+      "permanent": false
+    },
+    {
+      "source": "/dominoes/:path*",
+      "destination": "https://www.sixguess.com/dominoes/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/spades",
+      "destination": "https://www.sixguess.com/spades",
+      "permanent": false
+    },
+    {
+      "source": "/spades/:path*",
+      "destination": "https://www.sixguess.com/spades/:path*",
+      "permanent": false
+    }
   ]
 }
